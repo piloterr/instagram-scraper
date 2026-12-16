@@ -15,8 +15,8 @@ Use it for brand monitoring, social listening, influencer research, ad intellige
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Instagram Post Info API](#instagram-post-info-api) | `/v2/instagram/post/info` | 1 | Monitor competitors and market trends by scraping Instagram posts for valuable data. |
-| [Instagram User Info API](#instagram-user-info-api) | `/v2/instagram/user/info` | 1 | Gather user insights efficiently from Instagram for targeted marketing strategies. |
+| [Instagram Post Info API](#instagram-post-info-api) | `/v2/instagram/post/info` | 100 | Monitor competitors and market trends by scraping Instagram posts for valuable data. |
+| [Instagram User Info API](#instagram-user-info-api) | `/v2/instagram/user/info` | 100 | Gather user insights efficiently from Instagram for targeted marketing strategies. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Monitor competitors and market trends by scraping Instagram posts for valuable data.
 
-`GET | POST https://api.piloterr.com/v2/instagram/post/info` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/instagram/post/info` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -207,7 +207,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 Gather user insights efficiently from Instagram for targeted marketing strategies.
 
-`GET | POST https://api.piloterr.com/v2/instagram/user/info` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/instagram/user/info` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -397,7 +397,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/instagram/post/info` **1**, `/v2/instagram/user/info` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/instagram/post/info` **100**, `/v2/instagram/user/info` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Instagram API return?
 
